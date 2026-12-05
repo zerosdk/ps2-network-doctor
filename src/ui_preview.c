@@ -776,7 +776,7 @@ static void init_state(preview_t *p)
     int i;
 
     memset(p, 0, sizeof(*p));
-    snprintf(title_buf, sizeof(title_buf), "PS2 NETWORK DOCTOR  %s (build %s)",
+    snprintf(title_buf, sizeof(title_buf), "PS2 NETWORK DOCTOR %s (build %s)",
              P2ND_VERSION, P2ND_BUILD_ID);
     p->running = -1;
     p->st.title = title_buf;
@@ -801,7 +801,7 @@ int ui_preview_run(void)
     sceSifInitRpc(0);
     ui_term_init();
 
-    ui_term_printf("PS2 NETWORK DOCTOR  %s (build %s)", P2ND_VERSION, P2ND_BUILD_ID);
+    ui_term_printf("PS2 NETWORK DOCTOR %s (build %s)", P2ND_VERSION, P2ND_BUILD_ID);
     ui_term_printf("WIRE VIEW UI  -  phase 2 preview");
     ui_term_printf("mode %s  source %s", P2ND_BUILD_MODE, P2ND_SOURCE_FINGERPRINT);
     ui_term_printf("No diagnostics run in this build.");

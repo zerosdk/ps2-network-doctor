@@ -3011,7 +3011,7 @@ int p2nd_receipt_write(const p2nd_facts_t *before,
         return -1;
 
     len = snprintf(text, sizeof(text),
-        "PS2 NETWORK DOCTOR  %s (build %s)\r\n"
+        "PS2 NETWORK DOCTOR %s (build %s)\r\n"
         "EEPROM REPAIR RECEIPT\r\n"
         "generated: %s\r\n"
         "\r\n"
@@ -3915,7 +3915,7 @@ int p2nd_pipeline_run(void)
     memset(console_rom, 0, sizeof(console_rom));
     GetRomName(console_rom);
     console_rom[14] = '\0';
-    scr_printf("PS2 NETWORK DOCTOR  %s (build %s)\n", P2ND_VERSION, P2ND_BUILD_ID);
+    scr_printf("PS2 NETWORK DOCTOR %s (build %s)\n", P2ND_VERSION, P2ND_BUILD_ID);
     scr_printf("Build: %s | Driver: %s\n", P2ND_BUILD_TIMESTAMP, P2ND_DRIVER_VARIANT);
     scr_printf("Adapter + HDD identify + USB report\n\n");
 
@@ -3997,7 +3997,7 @@ int p2nd_pipeline_run(void)
     /* Keep the completion state visible even after the diagnostic log fills
        the screen. The program intentionally waits here for a console reset. */
     p2nd_screen_reset();
-    scr_printf("PS2 NETWORK DOCTOR  %s (build %s)\n", P2ND_VERSION, P2ND_BUILD_ID);
+    scr_printf("PS2 NETWORK DOCTOR %s (build %s)\n", P2ND_VERSION, P2ND_BUILD_ID);
     scr_printf("Build: %s | Driver: %s\n", P2ND_BUILD_TIMESTAMP, P2ND_DRIVER_VARIANT);
     if (save_rc == 0) {
         scr_printf("REPORT SAVED TO USB:\n");

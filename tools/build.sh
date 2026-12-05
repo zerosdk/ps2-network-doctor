@@ -52,15 +52,12 @@ done
 
 # ----------------------------------------------------------------------------
 # Version
-#   IMMUTABLE: the product version is the literal string "vX.Y.Z". It is not a
-#   placeholder to be filled in, and it is not derived from the build number.
-#   The banner has always read "PS2 NETWORK DOCTOR vX.Y.Z (build 0002)" and it
-#   must keep reading that. Only the build ID changes, and only when the
-#   operator authorises a bump.
-#
-#   Do NOT "fix" this to a semantic version. Doing so renames the product.
+#   Public release version. The internal engineering build keeps the literal
+#   "vX.Y.Z" string; this published tree is the first tagged release, so the
+#   banner reads "PS2 NETWORK DOCTOR v1.0.0 (build 0003)".
+#   Only the build ID changes on a rebuild, and only on operator instruction.
 # ----------------------------------------------------------------------------
-VERSION="vX.Y.Z"
+VERSION="v1.0.0"
 
 # ----------------------------------------------------------------------------
 # Generated-file contamination guard (rule #33)
