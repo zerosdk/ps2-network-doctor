@@ -1,0 +1,16 @@
+dev9_IMPORTS_start
+I_SpdGetEthernetID
+dev9_IMPORTS_end
+
+sifman_IMPORTS_start
+I_sceSifSetDma
+I_sceSifDmaStat
+sifman_IMPORTS_end
+
+sysclib_IMPORTS_start
+I_memset
+sysclib_IMPORTS_end
+
+thbase_IMPORTS_start
+I_DelayThread
+thbase_IMPORTS_end

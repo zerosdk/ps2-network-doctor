@@ -1,0 +1,19 @@
+{
+  "version": "vX.Y.Z",
+  "build_id": "0003",
+  "build_timestamp_utc": "2026-12-05T07:38:10Z",
+  "source_fingerprint": "dfc3acfd0e2fff25017333e934cbf366a36de61ea5d675f56766fcc926398d80",
+  "driver_variant": "probe+dev9+netman+smap+ps2atad+eeprom_dump+ee_write+poweroff",
+  "driver_inputs": [],
+  "repair_enabled": 1,
+  "build_mode": "REPAIR",
+  "ui_preview": 0,
+  "rehearsal": 0,
+  "ps2sdk": "/home/user/ps2dev/ps2sdk",
+  "build_command": "make (clean)",
+  "build_exit_status": 0,
+  "elf": "PS2_NETWORK_DOCTOR.elf",
+  "elf_size_bytes": 2420516,
+  "elf_sha256": "5823fd30f1676375802c3eb96002d8b3cd838ac8a2901863e56070f1c9cf5af7",
+  "build_log": "/tmp/p2nd_build.log"
+}

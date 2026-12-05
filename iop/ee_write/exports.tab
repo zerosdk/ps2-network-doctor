@@ -1,0 +1,6 @@
+/* ee_write.irx export table - Phase C EEPROM word 0 repair */
+
+DECLARE_EXPORT_TABLE(ee_write, 1, 0)
+	DECLARE_EXPORT(_start)
+	DECLARE_EXPORT(p2nd_ee_write_run)
+END_EXPORT_TABLE

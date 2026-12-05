@@ -1,0 +1,27 @@
+THIRD-PARTY NOTICES - PS2 Network Doctor
+
+The MIT license in LICENSE covers the original code in this repository. This
+project links against, and in places derives from, third-party PS2 software
+with its own terms.
+
+1. ps2sdk - Academic Free License v2.0
+   https://github.com/ps2dev/ps2sdk
+   The IOP modules are built against ps2sdk headers and libraries, and the
+   following files are derived from ps2sdk sources:
+
+     iop/smap_diag/   - SMAP driver diagnostics, derived from ps2sdk smap.
+                        Original license text kept at iop/smap_diag/LICENSE
+                        (Academic Free License v2.0).
+     iop/atad/        - ATAD driver, derived from ps2sdk ps2atad.
+                        Provenance recorded at iop/atad/ORIGIN.txt.
+
+2. gsKit - GNU Lesser General Public License v2.1
+   https://github.com/ps2dev/gsKit
+   All graphics go through gsKit. A built PS2_NETWORK_DOCTOR.elf statically
+   contains gsKit code, so redistributing a binary carries the LGPL 2.1
+   obligations: ship the corresponding source (this repository is it) and the
+   notices, and do not impose terms that forbid relinking against a modified
+   gsKit.
+
+3. The 93C46 EEPROM behaviour modelled in tests/ comes from the chip's public
+   datasheet; the model is a test aid, not a chip vendor's code.

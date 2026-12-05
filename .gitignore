@@ -1,0 +1,25 @@
+# Build output
+*.elf
+*.irx
+*.o
+obj/
+bin/
+*.map
+
+# Staged / generated headers
+src/p2nd_build_info.h
+src/iop/*_irx.c
+
+# Run archives: real EEPROM dumps, reports and transcripts from hardware runs.
+# These contain live MAC addresses and LAN data and are kept in the private
+# working tree, not in the public repository.
+runs/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+__pycache__/
+*.pyc

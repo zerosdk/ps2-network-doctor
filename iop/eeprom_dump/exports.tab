@@ -1,0 +1,6 @@
+/* eeprom_dump.irx export table */
+
+DECLARE_EXPORT_TABLE(eeprom_dump, 1, 0)
+	DECLARE_EXPORT(_start)
+	DECLARE_EXPORT(p2nd_eeprom_dump_run)
+END_EXPORT_TABLE
