@@ -1,9 +1,9 @@
-# PS2 NETWORK DOCTOR - PROJECT MASTER
+# PS2 NETWORK DOCTOR v1.0.0 (build 0003) - PROJECT MASTER
 
 **Document role:** live project memory - current state, environment, defects, decisions, findings, next action.
 Editable.
 **Agent permission:** editable; this file and `Breakthrough.md` are the only editable documents.
-**Active build:** 0003 (work starts here).
+**Active build:** v1.0.0 (build 0003). Work starts here.
 **Baseline (read-only):** `Build 0002 - (READ ONLY)` - the frozen build that repaired the adapter. Every
 "preserve existing behavior" check is made against this tree.
 **Frozen and read-only:** Build 0001 (first EEPROM dumper). **Retired:** Build 0034 (historical only).
@@ -134,10 +134,11 @@ Retired spec requirements that are deliberately not implemented: SELECT hide/sho
 
 | Build | Artifact | Size | SHA-256 | Source fingerprint | Notes |
 |---|---|---|---|---|---|
+| v1.0.0 (public release) | `PS2_NETWORK_DOCTOR.elf` | 2,420,508 B | `f03adf1786542b0bef93fc7022105eb72e0868ee45b6c96ca67c61b8d8a4fb19` | `3781dc62b68b985234349ce40a4f93d62615c1483d0c5476d9e6aa3dd3946f0c` | public release: REPAIR build, banner `PS2 NETWORK DOCTOR v1.0.0 (build 0003)`, manifest `manifests/v1.0.0-build-0003.json` |
 | 0002 (baseline) | `Build 0002 - (READ ONLY)/PS2_NETWORK_DOCTOR.elf` | 1,888,612 B | `489e3809cfe581af588d183164cad72f8fa1490c70f4975e29fc08ae3cf01331` | `d142e0b970f7642eff136cb411fd38902070c87fd61ea01b0ca179a0c19afa52` | manifest `manifests/vX.Y.Z-build-0002.json`, embedded ID `0002`, built `2026-11-30T13:52:01Z`. The artifact that repaired the adapter. Read-only. |
 | 0001 | `Build 0001 - (READ ONLY)/PS2_NETWORK_DOCTOR.elf` | 1,840,624 B | `D2110B8B23A1C33B35E8FF10571C91F2C896460B10E554FCC0AF0993AF750307` | `a13e4f9883fc4897a902508cacdcbdc7c38179abed95938932645633f7031d91` | first EEPROM dumper, stock SMAP, no repair. Reference for the pre-repair state. Read-only. |
-| 0003 (diagnostic, verified) | `Build 0003/PS2_NETWORK_DOCTOR.elf` (archived to `runs/2026-12-02_screen_log_clean/`) | 1,938,508 B | `70a772e3e12afd13e95b95d7440e235a5b269b8f78697a41873136f4b73fc307` | `ef992571...`-predecessor | manifest `manifests/vX.Y.Z-build-0003.json` (archived beside the ELF), embedded ID `0003`, built `2026-12-02T02:23:41Z`, `repair_enabled: 0` (`VERIFY`). **Verified on hardware 2026-12-02:** HDD stack, power-off, screen renderer and clean screen log all confirmed. Last diagnostic artifact of the linear design. |
-| 0003 (rehearsal, shipped for the consent rehearsal) | `Build 0003/PS2_NETWORK_DOCTOR.elf` | 2,380,056 B | `696a121eeccf01bac5813d580f71b11cfdb3eedf713d237892befa0039ce73a5` | recomputed at release | manifest `manifests/vX.Y.Z-build-0003.json`, embedded ID `0003`, `build_mode: UI-REHEARSAL`, `rehearsal: 1`, `repair_enabled: 0`. Consent box 240 x 89.5, **static**: `WARNING`, `Repair Now?`, `YES`/`NO`, `X select   TRIANGLE back`, all at `UI_DLG_SCALE` 0.34. Carries BUG-051..BUG-063 plus the static-box decision. Box appearance and gate confirmed on hardware (`4b1076c9` run, `runs/` entry pending); gate proven at `61e334f7`/`8b5dff12`/`00225739`/`e668b321`. |
+| 0003 (diagnostic, verified) | `Build 0003/PS2_NETWORK_DOCTOR.elf` (archived to `runs/2026-12-02_screen_log_clean/`) | 1,938,508 B | `70a772e3e12afd13e95b95d7440e235a5b269b8f78697a41873136f4b73fc307` | `ef992571...`-predecessor | manifest `manifests/v1.0.0-build-0003.json` (archived beside the ELF), embedded ID `0003`, built `2026-12-02T02:23:41Z`, `repair_enabled: 0` (`VERIFY`). **Verified on hardware 2026-12-02:** HDD stack, power-off, screen renderer and clean screen log all confirmed. Last diagnostic artifact of the linear design. |
+| 0003 (rehearsal, shipped for the consent rehearsal) | `Build 0003/PS2_NETWORK_DOCTOR.elf` | 2,380,056 B | `696a121eeccf01bac5813d580f71b11cfdb3eedf713d237892befa0039ce73a5` | recomputed at release | manifest `manifests/v1.0.0-build-0003.json`, embedded ID `0003`, `build_mode: UI-REHEARSAL`, `rehearsal: 1`, `repair_enabled: 0`. Consent box 240 x 89.5, **static**: `WARNING`, `Repair Now?`, `YES`/`NO`, `X select   TRIANGLE back`, all at `UI_DLG_SCALE` 0.34. Carries BUG-051..BUG-063 plus the static-box decision. Box appearance and gate confirmed on hardware (`4b1076c9` run, `runs/` entry pending); gate proven at `61e334f7`/`8b5dff12`/`00225739`/`e668b321`. |
 | 0003 (active, Phase 7 Fix - archived for the rehearsal) | `runs/2026-12-04_phase7_fix_c3ca17a1/PS2_NETWORK_DOCTOR.elf` | 2,361,316 B | `c3ca17a18f9368e6ed83b1d37c1a6d13965259147365db2450cb3a7babdc70fb` | `a086e931e9ac94dc3932ecf868de7366cb5ff1fb08e66c90725d9b5467a3eaf7` | manifest beside the ELF, embedded ID `0003`, `build_mode: REPAIR`, `repair_enabled: 1`. The artifact that can actually repair: BUG-046..050 fixed, write gated by verdict + consent + fresh re-read. Restore it over `Build 0003/PS2_NETWORK_DOCTOR.elf` when a real repair is wanted. |
 | 0003 (Phase 7 gate run 19, superseded) | - | 2,360,928 B | `b3e5564cc5646ca4b2196b186f302576870aa14a51177af56132fa9b6d08b5ae` | `1cfff05cb2f7add7e5b2c596a3715e672d7024b2813d257209bc91db2e2659da` | `build_mode: REPAIR`, `repair_enabled: 1`. **Run 19 PASS:** `write path: OPEN (this build)`, `word 0 action: not attempted (Check is read-only)`, `HEALTHY`, Fix greyed, `writes=0`, image `9982284d`. Evidence: `runs/2026-12-04_phase7_gate/`. |
 | 0003 (chain audit, superseded) | - | 2,351,952 B | `62b699003f3d86ffa6444592be66c9ecc8331718ed95d594a583f34cf85dfdc6` | see manifest | `build_mode: VERIFY`, `repair_enabled: 0`. BUG-043/044/045 fixed. Superseded by Phase 7. |
@@ -831,7 +832,7 @@ Build 0003 difference can only come from Build 0003 changes.
 `build 0003`, `PS2_NETWORK_DOCTOR.elf`, 1,889,512 bytes, sha256
 `911062bab3623202d30531f50ed975d934a67b956feeb7c196e0cdfb7d422a35`, source fingerprint
 `71004350acd0f60dbb14a69c8d932cae7fd8b463282b6ab3e461eaa9b5bc8a4b`, manifest
-`manifests/vX.Y.Z-build-0003.json`, build exit status 0, Windows and Linux copies hash-identical. It contains
+`manifests/v1.0.0-build-0003.json`, build exit status 0, Windows and Linux copies hash-identical. It contains
 BUG-014, BUG-015 and BUG-017; it is not a feature build - the behaviour of a run is that of Build 0002 with truthful
 labels.
 
@@ -1189,7 +1190,7 @@ Build-system notes learned the hard way:
   wLaunchELF usually leaves `sio2man`/`padman` resident, so the first real run would otherwise print
   `LOAD FAILED` for modules that are present and working.
 - The build script refuses to build when the manifest for that `--build-id` already exists (memory #92): move
-  `manifests/vX.Y.Z-build-0003.json` to `/tmp/` before each rebuild.
+  `manifests/v1.0.0-build-0003.json` to `/tmp/` before each rebuild.
 
 ### 9.1 Phase records and stage logging (2026-12-03)
 

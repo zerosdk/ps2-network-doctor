@@ -1,5 +1,7 @@
 # PS2 Network Doctor
 
+**Release: v1.0.0 (build 0003)** - the binary prints `PS2 NETWORK DOCTOR v1.0.0 (build 0003)`.
+
 A PlayStation 2 homebrew diagnostic and repair tool for the **Network Adaptor**
 (SCPH-10281 and friends) - the Ethernet + modem expansion most fat PS2s need for
 online play.
@@ -65,8 +67,8 @@ and the `ps2dev` toolchain. The build host is Linux or WSL.
 export PS2DEV=/usr/local/ps2dev
 export PS2SDK=$PS2DEV/ps2sdk
 
-./tools/build.sh --build-id 0001              # verify-only artifact
-./tools/build.sh --build-id 0001 --repair     # artifact with the real writer
+./tools/build.sh --build-id 0003              # verify-only artifact
+./tools/build.sh --build-id 0003 --repair     # artifact with the real writer
 ./tools/sim.sh                                # host-side test suites
 ```
 

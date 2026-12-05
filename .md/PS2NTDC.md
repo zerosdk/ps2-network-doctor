@@ -1,10 +1,10 @@
-# PS2 NETWORK DOCTOR - BUILD 0003 - BINDING SPECIFICATION (PS2NTDC)
+# PS2 NETWORK DOCTOR v1.0.0 (build 0003) - BINDING SPECIFICATION (PS2NTDC)
 
 **Document role:** binding scope, rules, protocol, workflow, and acceptance criteria. Operator-owned.
 **Agent permission:** READ-ONLY. Do not edit, append to, or replace this file. The one exception was the
 2026-12-01 rewrite that produced this document, performed under an explicit operator instruction. From now on
 it is read-only again.
-**Active build:** 0003.
+**Active build:** v1.0.0 (build 0003).
 **Baseline (read-only):** `Build 0002 - (READ ONLY)` - the frozen Build 0002 tree. Every "preserve existing
 behavior" requirement is measured against this tree.
 **Frozen and read-only:** Build 0001 (first EEPROM dumper). **Retired:** Build 0034 (historical only, no longer
@@ -30,7 +30,7 @@ ask the operator. The operator's latest explicit instruction always overrides th
 
 ## 2. Mission
 
-Deliver Build 0003: a PS2 homebrew diagnostic that (a) preserves every Build 0002 feature, (b) carries the
+Deliver PS2 NETWORK DOCTOR v1.0.0 (build 0003): a PS2 homebrew diagnostic that (a) preserves every Build 0002 feature, (b) carries the
 EEPROM acquisition suite P1-P7 that already works, (c) can repair a specific, well-understood EEPROM defect
 with an explicit opt-in, and (d) can prove a repair. Build 0003 also fixes the report defects carried over
 from Build 0002 (R37, R38, R39).
@@ -258,7 +258,7 @@ overwrite. On failure print the 128 bytes as 8 lines of 16 and `FILE EXPORT: FAI
 `(w3-w1-w2)&0xFFFF` when mismatched, SHA-256, and the count of words 4..63 equal to `FFFF`. Exit 0 success,
 1 error, 2 bad usage.
 
-## 10. Build 0003 requirements
+## 10. v1.0.0 (build 0003) requirements
 
 **R37 - General repair path (word 0 only).** The repair module must stop assuming the words of one specific
 adapter. New behavior:
@@ -338,7 +338,7 @@ inconclusive check; wake/HDD results; files added or modified; and the exact opc
 
 ## 12. Completion definition
 
-Build 0003 is complete when:
+PS2 NETWORK DOCTOR v1.0.0 (build 0003) is complete when:
 
 1. all Build 0002 functionality is preserved and runs;
 2. the suite follows sections 7-9;

@@ -1,9 +1,9 @@
-# PS2 NETWORK DOCTOR - TECHNICAL FINDINGS RECORD
+# PS2 NETWORK DOCTOR v1.0.0 (build 0003) - TECHNICAL FINDINGS RECORD
 
 **Role:** how the hardware actually behaves, what was measured, why the repair is correct, and which mistakes
 took time. Rules are in `PS2NTDC.md`. Live state is in `PROJECT_MASTER.md`.
 **Agent permission:** editable, append-style. Findings and evidence only; no rules, no to-do lists, no status.
-**Scope:** Build 0001, Build 0002 and Build 0003 findings, carried forward as established knowledge.
+**Scope:** Build 0001, Build 0002 and Build 0003 findings, released as PS2 NETWORK DOCTOR v1.0.0 (build 0003), carried forward as established knowledge.
 **Baseline:** `Build 0002 - (READ ONLY)`. **Reference:** `Build 0001 - (READ ONLY)`. Both are research/reference
 material alongside `/home/user/ps2_research/`; read only, never build or run.
 
